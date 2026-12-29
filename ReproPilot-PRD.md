@@ -90,7 +90,7 @@ ReproPilot 是 DeepSeek Harness 的科研诊断插件。它帮助管理学研究
 
 三项差异均小于 0.0005，对应论文三位小数的舍入精度。结论仅覆盖选定回归的数值对照。结果不能单独支持因果判断。
 
-证据见 [管理学报告](management-case.html)、[计算记录](management-evidence.json) 和 [模型调用记录](management-workflow.json)。参考论文为 Kleiber 与 Zeileis 的 The Grunfeld Data at 50，第 3 节第 8 页。
+证据见 [管理学报告](outputs/management-case.html)、[计算记录](outputs/management-evidence.json) 和 [模型调用记录](outputs/management-workflow.json)。参考论文为 Kleiber 与 Zeileis 的 The Grunfeld Data at 50，第 3 节第 8 页。
 
 ## 8. 效果评估计划
 

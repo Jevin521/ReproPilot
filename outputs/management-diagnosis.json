@@ -1,0 +1,192 @@
+{
+  "schema": "repropilot-diagnosis/1",
+  "date": "2026-12-29",
+  "case": "General Motors investment regression: estimate vs published numbers",
+  "paper": {
+    "title": "The Grunfeld Data at 50",
+    "authors": [
+      "Christian Kleiber",
+      "Achim Zeileis"
+    ],
+    "year": 2010,
+    "url": "https://www.zeileis.org/papers/Kleiber%2BZeileis-2010.pdf",
+    "doi": "10.1111/j.1468-0475.2010.00513.x",
+    "section": "3. Replication",
+    "printed_page": 8,
+    "pdf_page": 8,
+    "reference_note": "Authors' recomputed GM coefficients and R-squared, rounded to three decimals."
+  },
+  "data": {
+    "source": "statsmodels 0.14.5 public domain Grunfeld dataset",
+    "source_url": "https://www.statsmodels.org/stable/datasets/generated/grunfeld.html",
+    "sha256": "6f6ca138e645eeee6ff3e54fe5b9b498f7ddb5c484237d2a8489c524b3c94098",
+    "rows": 220,
+    "firms": 11,
+    "selected_firm": "General Motors",
+    "selected_rows": 20,
+    "years": [
+      1935,
+      1954
+    ],
+    "missing_cells": 0,
+    "panel_evidence_id": "ff67d8e184c13718642268b14ba6a0ddf9866b4519aed030ba062b5cb2b77f1c",
+    "panel_sha256": "6f6ca138e645eeee6ff3e54fe5b9b498f7ddb5c484237d2a8489c524b3c94098",
+    "upstream_identity": "byte-identical to statsmodels v0.14.5 statsmodels/datasets/grunfeld/grunfeld.csv"
+  },
+  "model": {
+    "formula": "invest = intercept + beta_value * value + beta_capital * capital",
+    "estimator": "OLS with intercept, one firm",
+    "units": "millions of 1947 dollars",
+    "tolerance_absolute": 0.0005
+  },
+  "estimates": {
+    "intercept": -149.78245332219637,
+    "value": 0.11928083254447833,
+    "capital": 0.37144480727208085,
+    "r_squared": 0.9213540209970145
+  },
+  "regression_artifact": {
+    "evidence_id": "6dfccb3d4f1f5914e4f287b4be36f90445f0fe0ab50b5b59587ba023d1720f7a",
+    "sha256": "93bde43bfd7dc52e8f67214a6a516750b675490f05f99c88c73df24f45636634",
+    "script_sha256": "523ab7411fccc395241018eb74504e5c4feeb4e3a921d15f24efae821f616c27",
+    "artifact_status": "pass"
+  },
+  "comparisons": {
+    "authors_recomputed_2010": {
+      "source": "Kleiber & Zeileis (2010), section 3, printed page 8: values 0.119, 0.371, 0.921",
+      "atol": 0.0005,
+      "overall_status": "pass",
+      "metrics": {
+        "value": {
+          "reference": 0.119,
+          "estimate": 0.11928083254447833,
+          "absolute_difference": 0.00028083254447833217,
+          "relative_difference_percent": 0.23599373485574132,
+          "tolerance": 0.0005,
+          "tolerance_multiple": 0.5616650889566643,
+          "status": "pass",
+          "comparison_evidence_id": "56ead19d363cdfe11ab09b27fbf25143e37afbff36f2dd7d69a5dbdb53df1a22"
+        },
+        "capital": {
+          "reference": 0.371,
+          "estimate": 0.37144480727208085,
+          "absolute_difference": 0.00044480727208084936,
+          "relative_difference_percent": 0.11989414341801871,
+          "tolerance": 0.0005,
+          "tolerance_multiple": 0.8896145441616987,
+          "status": "pass",
+          "comparison_evidence_id": "fb1e05f4809fd13ff9fed185ae88d107559b7cbda7c0f873d502c8f689b16d43"
+        },
+        "r_squared": {
+          "reference": 0.921,
+          "estimate": 0.9213540209970145,
+          "absolute_difference": 0.0003540209970144259,
+          "relative_difference_percent": 0.038438761890817144,
+          "tolerance": 0.0005,
+          "tolerance_multiple": 0.7080419940288518,
+          "status": "pass",
+          "comparison_evidence_id": "43d1ba8a1654f0dee3b8c2bf9fece32f8d8cb666d4d35f5b35079e3ea61a54f8"
+        }
+      }
+    },
+    "grunfeld_original_1958": {
+      "source": "Grunfeld (1958) values as quoted in Kleiber & Zeileis (2010), section 3, page 8: 0.116, 0.4 (=0.400), 0.919",
+      "atol": 0.0005,
+      "overall_status": "fail",
+      "metrics": {
+        "value": {
+          "reference": 0.116,
+          "estimate": 0.11928083254447833,
+          "absolute_difference": 0.003280832544478321,
+          "relative_difference_percent": 2.828303917653725,
+          "tolerance": 0.0005,
+          "tolerance_multiple": 6.561665088956642,
+          "status": "fail",
+          "comparison_evidence_id": "9946baf0ac4effca2792867bb283bf982aa37c0d078f00588faa2fe7276e754c"
+        },
+        "capital": {
+          "reference": 0.4,
+          "estimate": 0.37144480727208085,
+          "absolute_difference": 0.028555192727919176,
+          "relative_difference_percent": -7.138798181979794,
+          "tolerance": 0.0005,
+          "tolerance_multiple": 57.110385455838355,
+          "status": "fail",
+          "comparison_evidence_id": "ac7dfb5b096d0627328a2d6ccb687e5c87aada06af69e55e5859a919e6fed80a"
+        },
+        "r_squared": {
+          "reference": 0.919,
+          "estimate": 0.9213540209970145,
+          "absolute_difference": 0.0023540209970144277,
+          "relative_difference_percent": 0.2561502717099486,
+          "tolerance": 0.0005,
+          "tolerance_multiple": 4.708041994028855,
+          "status": "fail",
+          "comparison_evidence_id": "5a07ba7ebd5478d42519e76e0a643f6b1a6259dc78a0a2d27b9fd03255527f39"
+        }
+      }
+    }
+  },
+  "interpretation": [
+    "Differences vs the authors' recomputed values are exactly 3-decimal rounding: each estimate rounds to the reported value and each absolute difference is below 0.0005.",
+    "Differences vs Grunfeld's original GM numbers are 6.6x, 57.1x and 4.7x the rounding tolerance and are not rounding.",
+    "The paper says numerical problems are unlikely and attributes the GM gap to differences in the data (wrong inputs or unacknowledged data revisions); the explanation is probably lost to antiquity.",
+    "The status field in management-evidence.json compares against the authors' recomputed values, not Grunfeld's original reported values; pass must not be read as reproducing the thesis numbers."
+  ],
+  "paper_quotes": [
+    {
+      "page": 8,
+      "evidence_id": "d0a1fe3c66fb2cfa02d29c9f63749e0a52778306d9797b2fe79b59b8afa964f8",
+      "text": "the only problem is General Motors, for which the coefficients on capital and value are given as 0.4 and 0.116 (we take the former to mean 0.400 as all other values are rounded to three digits by Grunfeld), whereas our computations suggest 0.371 and 0.119. Also, Grunfeld's R2 is 0.919 while we obtain 0.921."
+    },
+    {
+      "page": 8,
+      "evidence_id": "d0a1fe3c66fb2cfa02d29c9f63749e0a52778306d9797b2fe79b59b8afa964f8",
+      "text": "In view of the excellent agreement of all other estimates numerical problems are unlikely."
+    },
+    {
+      "page": 8,
+      "evidence_id": "d0a1fe3c66fb2cfa02d29c9f63749e0a52778306d9797b2fe79b59b8afa964f8",
+      "text": "there are differences in the data, be they wrong inputs or unacknowledged data revisions. The explanation for these remaining discrepancies is probably lost to antiquity."
+    },
+    {
+      "page": 9,
+      "evidence_id": "fe6292ffb4b45d01757a089e63aa0b337f1b263513b34e832d3df83b93d3e23b",
+      "text": "Griliches and Wallace (1965) reproduce Grunfeld's estimates for six firms, they also add an aggregate relation based on these six firms. This aggregate relation is again not reproducible, since their subset includes GM this would seem to support our hypothesis that, for this corporation, Grunfeld used data that differed from those given in his thesis."
+    }
+  ],
+  "paper_pdf": {
+    "pages": 16,
+    "sha256": "e5c4a6f68ff3fd260b8a32b7e4584c411ecdf4709b065d8a7fe7e1d172ec35b1",
+    "path": "work/management/grunfeld-data-at-50.pdf"
+  },
+  "auxiliary_check": {
+    "package": "statsmodels 0.14.5",
+    "n": 20,
+    "params": {
+      "const": -149.78245332220104,
+      "value": 0.11928083254447945,
+      "capital": 0.3714448072720808
+    },
+    "bse": {
+      "const": 105.8421247660263,
+      "value": 0.025834169465480228,
+      "capital": 0.03707282414336263
+    },
+    "pvalues": {
+      "const": 0.17508219758200996,
+      "value": 0.00024589906098837803,
+      "capital": 1.5050619001309623e-08
+    },
+    "rsquared": 0.9213540209970145,
+    "rsquared_adj": 0.9121015528790162,
+    "note": "Independent statsmodels refit, not a ReproPilot result."
+  },
+  "limitations": [
+    "Only the General Motors OLS (two slopes and R-squared) is checked. Other firms and other paper results are not.",
+    "compare_results is a numeric comparison only; protocol agreement was checked manually (same dataset hash, same GM 1935-1954 subsample, same intercept OLS, same units).",
+    "Coefficients are conditional associations, not causal effects.",
+    "The paper documents multiple erroneous versions of the Grunfeld data; the dataset version matters.",
+    "The cause of the discrepancy with Grunfeld's original GM numbers is unknown; the paper only hypothesises data differences."
+  ]
+}
