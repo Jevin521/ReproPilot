@@ -1,0 +1,25 @@
+{
+  "provider": "DeepSeek",
+  "mode": "real Harness and real model",
+  "exit_code": 0,
+  "tool": "repropilot",
+  "operation": "healthcheck",
+  "tool_result_status": "completed",
+  "protocol_verified": true,
+  "event_types": [
+    "session",
+    "status",
+    "status",
+    "thinking",
+    "tool_call",
+    "tool_result",
+    "status",
+    "status",
+    "thinking",
+    "text",
+    "status",
+    "status",
+    "final"
+  ],
+  "scope": "Healthcheck only; Docker and full paper reproduction remain unverified."
+}

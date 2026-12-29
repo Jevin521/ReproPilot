@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema_version", "operation", "input"],
+  "properties": {
+    "schema_version": {"const": "1"},
+    "operation": {"enum": ["healthcheck", "inspect_paper", "inspect_repo", "check_env", "prepare_run", "compare_results"]},
+    "input": {"type": "object"}
+  },
+  "additionalProperties": false
+}

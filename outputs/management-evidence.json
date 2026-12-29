@@ -1,0 +1,66 @@
+{
+  "case": "General Motors investment regression",
+  "paper": {
+    "title": "The Grunfeld Data at 50",
+    "authors": [
+      "Christian Kleiber",
+      "Achim Zeileis"
+    ],
+    "year": 2010,
+    "url": "https://www.zeileis.org/papers/Kleiber%2BZeileis-2010.pdf",
+    "doi": "10.1111/j.1468-0475.2010.00513.x",
+    "section": "3. Replication",
+    "printed_page": 8,
+    "pdf_page": 8,
+    "reference_note": "Authors' recomputed GM coefficients and R-squared, rounded to three decimals."
+  },
+  "data": {
+    "source": "statsmodels 0.14.5 public domain Grunfeld dataset",
+    "source_url": "https://www.statsmodels.org/stable/datasets/generated/grunfeld.html",
+    "sha256": "6f6ca138e645eeee6ff3e54fe5b9b498f7ddb5c484237d2a8489c524b3c94098",
+    "rows": 220,
+    "firms": 11,
+    "selected_firm": "General Motors",
+    "selected_rows": 20,
+    "years": [
+      1935,
+      1954
+    ],
+    "missing_cells": 0
+  },
+  "model": {
+    "formula": "invest = intercept + beta_value * value + beta_capital * capital",
+    "estimator": "OLS with intercept, one firm",
+    "units": "millions of 1947 dollars",
+    "tolerance_absolute": 0.0005
+  },
+  "estimates": {
+    "intercept": -149.78245332219637,
+    "value": 0.11928083254447833,
+    "capital": 0.37144480727208085,
+    "r_squared": 0.9213540209970145
+  },
+  "comparison": {
+    "value": {
+      "reference": 0.119,
+      "estimate": 0.11928083254447833,
+      "absolute_difference": 0.00028083254447833217,
+      "status": "pass"
+    },
+    "capital": {
+      "reference": 0.371,
+      "estimate": 0.37144480727208085,
+      "absolute_difference": 0.00044480727208084936,
+      "status": "pass"
+    },
+    "r_squared": {
+      "reference": 0.921,
+      "estimate": 0.9213540209970145,
+      "absolute_difference": 0.0003540209970144259,
+      "status": "pass"
+    }
+  },
+  "status": "pass",
+  "script_sha256": "523ab7411fccc395241018eb74504e5c4feeb4e3a921d15f24efae821f616c27",
+  "scope": "Selected GM OLS results reported by Kleiber and Zeileis. No causal interpretation."
+}

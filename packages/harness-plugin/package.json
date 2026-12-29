@@ -1,0 +1,30 @@
+{
+  "name": "dsh-repropilot",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml",
+    "python"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsc && node copy-python.mjs",
+    "test": "npm run build && node smoke.mjs"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

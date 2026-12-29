@@ -1,0 +1,13 @@
+{
+  "provider": "DeepSeek",
+  "exit_code": 0,
+  "operations": [
+    "inspect_panel",
+    "inspect_regression"
+  ],
+  "result_statuses": [
+    "ok",
+    "ok"
+  ],
+  "final_received": true
+}
